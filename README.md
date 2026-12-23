@@ -8,3 +8,4 @@ pen
 frame
 bangle
 jewellery
+footwear
