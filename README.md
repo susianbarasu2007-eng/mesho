@@ -7,3 +7,4 @@ belt
 pen
 frame
 bangle
+jewellery
