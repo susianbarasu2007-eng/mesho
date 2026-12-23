@@ -6,3 +6,4 @@ shoes
 belt
 pen
 frame
+bangle
