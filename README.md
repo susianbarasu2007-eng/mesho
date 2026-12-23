@@ -2,3 +2,4 @@
 dress
 things
 bag
+shoes
