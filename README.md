@@ -9,3 +9,4 @@ frame
 bangle
 jewellery
 footwear
+kids  product
