@@ -12,3 +12,4 @@ footwear
 kids  product
 watch
 beauty product
+gowns
