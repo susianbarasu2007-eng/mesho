@@ -11,3 +11,4 @@ jewellery
 footwear
 kids  product
 watch
+beauty product
