@@ -10,3 +10,4 @@ bangle
 jewellery
 footwear
 kids  product
+watch
