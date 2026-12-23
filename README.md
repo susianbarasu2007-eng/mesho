@@ -13,3 +13,4 @@ kids  product
 watch
 beauty product
 gowns
+rings
